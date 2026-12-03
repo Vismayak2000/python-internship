@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ABC College Management System</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="navbar container">
+      <a href="#home" class="logo">
+        <span class="logo-mark"><i class="fa-solid fa-graduation-cap"></i></span>
+        <span class="logo-text">ABC <span>College</span></span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </label>
+
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#departments">Departments</a></li>
+        <li><a href="#faculty">Faculty</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <a href="#" class="btn btn-small login-btn"><i class="fa-solid fa-right-to-bracket"></i> Login</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <span class="hero-badge">Established 2010 · A Trusted Name in Education</span>
+        <h1>Welcome to ABC College Management System</h1>
+        <p class="hero-subtitle">A Smarter Way to Manage Your College Activities</p>
+        <p class="hero-text">
+          ABC College of Arts and Science brings students, faculty and administrators together on one simple platform for academics, attendance, results and campus life.
+        </p>
+        <div class="hero-actions">
+          <a href="#courses" class="btn btn-primary">Explore Courses</a>
+          <a href="#" class="btn btn-outline">Student Login</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <p class="section-kicker">About the College</p>
+          <h2>ABC College of Arts and Science</h2>
+          <p class="lead">
+            A student-focused institution offering quality education, experienced faculty and a supportive campus community since 2010.
+          </p>
+          <p>
+            Our college combines strong academics with practical learning, helping students grow in knowledge, character and confidence. The management system makes everyday college work simple, clearer and more organised for everyone.
+          </p>
+          <div class="about-facts">
+            <div class="fact"><span>Established</span><strong>2010</strong></div>
+            <div class="fact"><span>Total Students</span><strong>2,500+</strong></div>
+            <div class="fact"><span>Total Faculty</span><strong>120+</strong></div>
+            <div class="fact"><span>Departments</span><strong>8+</strong></div>
+          </div>
+        </div>
+
+        <div class="about-panel">
+          <div class="about-panel-icon"><i class="fa-solid fa-school"></i></div>
+          <h3>Learning Made Simple</h3>
+          <p>One place for courses, departments, faculty details and student services.</p>
+          <ul class="check-list">
+            <li><i class="fa-solid fa-check"></i> Easy academic information</li>
+            <li><i class="fa-solid fa-check"></i> Clean and simple navigation</li>
+            <li><i class="fa-solid fa-check"></i> Support for students and staff</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="courses" class="section courses">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">What We Offer</p>
+          <h2>Popular Courses</h2>
+          <p>Choose from a range of undergraduate programmes designed for today's careers.</p>
+        </div>
+
+        <div class="card-grid">
+          <article class="course-card">
+            <div class="card-icon"><i class="fa-solid fa-laptop-code"></i></div>
+            <h3>BCA</h3>
+            <p class="course-full-name">Bachelor of Computer Applications</p>
+            <p>Learn programming, databases, web technologies and software development with a practical focus.</p>
+            <div class="card-meta"><i class="fa-regular fa-clock"></i> 3 Years</div>
+            <a href="#" class="text-link">View Details <i class="fa-solid fa-arrow-right"></i></a>
+          </article>
+
+          <article class="course-card">
+            <div class="card-icon"><i class="fa-solid fa-briefcase"></i></div>
+            <h3>BBA</h3>
+            <p class="course-full-name">Bachelor of Business Administration</p>
+            <p>Build a strong foundation in management, marketing, finance and business communication.</p>
+            <div class="card-meta"><i class="fa-regular fa-clock"></i> 3 Years</div>
+            <a href="#" class="text-link">View Details <i class="fa-solid fa-arrow-right"></i></a>
+          </article>
+
+          <article class="course-card">
+            <div class="card-icon"><i class="fa-solid fa-chart-line"></i></div>
+            <h3>B.Com</h3>
+            <p class="course-full-name">Bachelor of Commerce</p>
+            <p>Understand accounting, taxation, economics and modern commerce practices.</p>
+            <div class="card-meta"><i class="fa-regular fa-clock"></i> 3 Years</div>
+            <a href="#" class="text-link">View Details <i class="fa-solid fa-arrow-right"></i></a>
+          </article>
+
+          <article class="course-card">
+            <div class="card-icon"><i class="fa-solid fa-book-open"></i></div>
+            <h3>BA English</h3>
+            <p class="course-full-name">Bachelor of Arts</p>
+            <p>Explore literature, language and communication through classic and contemporary texts.</p>
+            <div class="card-meta"><i class="fa-regular fa-clock"></i> 3 Years</div>
+            <a href="#" class="text-link">View Details <i class="fa-solid fa-arrow-right"></i></a>
+          </article>
+
+          <article class="course-card">
+            <div class="card-icon"><i class="fa-solid fa-microchip"></i></div>
+            <h3>B.Sc Computer Science</h3>
+            <p class="course-full-name">Bachelor of Science</p>
+            <p>Study algorithms, systems, data science and emerging technologies with hands-on labs.</p>
+            <div class="card-meta"><i class="fa-regular fa-clock"></i> 3 Years</div>
+            <a href="#" class="text-link">View Details <i class="fa-solid fa-arrow-right"></i></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="departments" class="section departments">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">Our Campus</p>
+          <h2>Departments</h2>
+          <p>Each department focuses on practical learning, research and student development.</p>
+        </div>
+
+        <div class="card-grid department-grid">
+          <article class="department-card"><i class="fa-solid fa-laptop-code"></i><h3>Computer Science</h3></article>
+          <article class="department-card"><i class="fa-solid fa-chart-line"></i><h3>Commerce</h3></article>
+          <article class="department-card"><i class="fa-solid fa-briefcase"></i><h3>Management Studies</h3></article>
+          <article class="department-card"><i class="fa-solid fa-book-open"></i><h3>English</h3></article>
+          <article class="department-card"><i class="fa-solid fa-calculator"></i><h3>Mathematics</h3></article>
+          <article class="department-card"><i class="fa-solid fa-chart-bar"></i><h3>Statistics</h3></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faculty" class="section faculty">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">Meet Our Team</p>
+          <h2>Experienced Faculty</h2>
+          <p>Dedicated educators who guide students with knowledge, care and real-world insight.</p>
+        </div>
+
+        <div class="card-grid faculty-grid">
+          <article class="faculty-card">
+            <img src="https://ui-avatars.com/api/?name=Ananya+Sharma&background=0B2545&color=ffffff&size=300" alt="Portrait of Dr. Ananya Sharma">
+            <div class="faculty-info">
+              <h3>Dr. Ananya Sharma</h3>
+              <p class="designation">Professor &amp; Head</p>
+              <p class="department-name"><i class="fa-solid fa-building-columns"></i> Computer Science</p>
+            </div>
+          </article>
+
+          <article class="faculty-card">
+            <img src="https://ui-avatars.com/api/?name=Rajesh+Menon&background=1D5FA8&color=ffffff&size=300" alt="Portrait of Prof. Rajesh Menon">
+            <div class="faculty-info">
+              <h3>Prof. Rajesh Menon</h3>
+              <p class="designation">Associate Professor</p>
+              <p class="department-name"><i class="fa-solid fa-building-columns"></i> Commerce</p>
+            </div>
+          </article>
+
+          <article class="faculty-card">
+            <img src="https://ui-avatars.com/api/?name=Kavya+Iyer&background=2F80ED&color=ffffff&size=300" alt="Portrait of Ms. Kavya Iyer">
+            <div class="faculty-info">
+              <h3>Ms. Kavya Iyer</h3>
+              <p class="designation">Assistant Professor</p>
+              <p class="department-name"><i class="fa-solid fa-building-columns"></i> English</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="container stats-grid">
+        <div class="stat"><i class="fa-solid fa-user-graduate"></i><strong>2500+</strong><span>Students</span></div>
+        <div class="stat"><i class="fa-solid fa-chalkboard-user"></i><strong>120+</strong><span>Faculty Members</span></div>
+        <div class="stat"><i class="fa-solid fa-building-columns"></i><strong>8+</strong><span>Departments</span></div>
+        <div class="stat"><i class="fa-solid fa-award"></i><strong>15+</strong><span>Years of Excellence</span></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container contact-grid">
+        <div class="contact-details">
+          <p class="section-kicker">Get in Touch</p>
+          <h2>Contact Us</h2>
+          <p>Have a question about admissions, courses or the management system? We are happy to help.</p>
+          <div class="contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <div><strong>Address</strong><span>123 College Road, Education City, Bengaluru, Karnataka 560001</span></div>
+          </div>
+          <div class="contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <div><strong>Email</strong><span>info@abccollege.edu</span></div>
+          </div>
+          <div class="contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <div><strong>Phone</strong><span>+91 80 1234 5678</span></div>
+          </div>
+        </div>
+
+        <form class="contact-form" action="#" method="post">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="How can we help?" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Submit Message</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="logo footer-logo">
+          <span class="logo-mark"><i class="fa-solid fa-graduation-cap"></i></span>
+          <span class="logo-text">ABC <span>College</span></span>
+        </div>
+        <p>ABC College of Arts and Science offers quality education and a simple way to manage college activities for students, faculty and administrators.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#departments">Departments</a></li>
+          <li><a href="#faculty">Faculty</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <ul class="footer-contact">
+          <li><i class="fa-solid fa-location-dot"></i> 123 College Road, Education City, Bengaluru</li>
+          <li><i class="fa-solid fa-envelope"></i> info@abccollege.edu</li>
+          <li><i class="fa-solid fa-phone"></i> +91 80 1234 5678</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Follow Us</h3>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+        <p class="footer-note">Connecting students, faculty and administrators on one simple platform.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 ABC College of Arts and Science. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
